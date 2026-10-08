@@ -39,7 +39,7 @@ const structuredData = {
       closes: '19:00',
     },
   ],
-  sameAs: ['https://wa.me/6288222177678'],
+  sameAs: ['https://wa.me/62881022229288'],
 };
 
 function App(): JSX.Element {

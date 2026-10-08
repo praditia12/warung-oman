@@ -135,8 +135,8 @@ export const TESTIMONIALS: Testimonial[] = [
 export const CONTACT_INFO: ContactInfo = {
   address:
     'Jl. Sadang Kp. Sadang Kaler, RT.10/RW.04, Parung, Kec. Subang, Kabupaten Subang, Jawa Barat 41286',
-  whatsapp: '6288222177678', // change to actual number
-  whatsappDisplay: '+62 882-221-77678',
+  whatsapp: '62881022229288', // change to actual number
+  whatsappDisplay: '+62 881-0222-29288',
   operationalHours: [
     { day: 'Senin – Sabtu', hours: '07.00 – 20.00 WIB', isOpen: true },
     // { day: 'Sabtu', hours: '07.00 – 20.00 WIB', isOpen: true },

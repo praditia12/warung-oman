@@ -121,7 +121,7 @@ export function HeroSection(): JSX.Element {
                 <div className="mt-4 flex items-center justify-center gap-2 bg-primary-500/30 rounded-xl py-3 px-4 border border-primary-400/30">
                   <span className="w-2 h-2 bg-green-400 rounded-full animate-pulse" />
                   <span className="text-green-300 text-sm font-medium">Buka Setiap Hari</span>
-                  <span className="text-primary-200 text-sm">· 06.00 – 21.00 WIB</span>
+                  <span className="text-primary-200 text-sm">· 07.00 – 20.00 WIB</span>
                 </div>
               </div>
 

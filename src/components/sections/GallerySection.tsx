@@ -115,7 +115,7 @@ const GALLERY_ITEMS: GalleryCardProps[] = [
   },
   {
     emoji: '⚡',
-    title: 'Bayar Tagihan Listrik',
+    title: 'Bayar Tagihan',
     description: 'Proses cepat, langsung di tempat',
     bgClass: 'bg-gradient-to-br from-red-100 to-rose-200',
     delay: 500,
@@ -147,7 +147,7 @@ export function GallerySection(): JSX.Element {
 
         <div className="mt-10 text-center">
           <p className="text-gray-500 text-sm">
-            📸 Foto nyata menyusul — hubungi kami untuk informasi lebih lanjut
+            📸 Foto lainnya menyusul — hubungi kami untuk informasi lebih lanjut
           </p>
         </div>
       </div>

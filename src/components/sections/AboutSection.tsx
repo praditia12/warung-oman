@@ -34,6 +34,8 @@ function FeatureCard({ feature, index }: FeatureCardProps): JSX.Element {
 }
 
 export function AboutSection(): JSX.Element {
+  const currentYear = new Date().getFullYear();
+
   return (
     <SectionWrapper id="about" className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -75,7 +77,7 @@ export function AboutSection(): JSX.Element {
                 <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 bg-primary-500 rounded-full" />
               </div>
               <div className="text-center">
-                <p className="text-4xl font-bold font-display text-teal-600">2026</p>
+                <p className="text-4xl font-bold font-display text-teal-600">{currentYear}</p>
                 <p className="text-sm text-gray-500">Kini</p>
               </div>
             </div>
