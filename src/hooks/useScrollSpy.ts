@@ -4,23 +4,33 @@ export function useScrollSpy(sectionIds: string[]): string {
   const [activeSection, setActiveSection] = useState<string>(sectionIds[0] ?? '');
 
   useEffect(() => {
-    const handleScroll = (): void => {
-      const scrollY = window.scrollY + 100;
+    let frameId: number | null = null;
 
-      for (let i = sectionIds.length - 1; i >= 0; i--) {
-        const id = sectionIds[i];
-        if (!id) continue;
-        const el = document.getElementById(id);
-        if (el && el.offsetTop <= scrollY) {
-          setActiveSection(id);
-          break;
+    const handleScroll = (): void => {
+      if (frameId !== null) return;
+
+      frameId = window.requestAnimationFrame(() => {
+        frameId = null;
+        const scrollY = window.scrollY + 100;
+
+        for (let i = sectionIds.length - 1; i >= 0; i--) {
+          const id = sectionIds[i];
+          if (!id) continue;
+          const el = document.getElementById(id);
+          if (el && el.offsetTop <= scrollY) {
+            setActiveSection((current) => (current === id ? current : id));
+            break;
+          }
         }
-      }
+      });
     };
 
     window.addEventListener('scroll', handleScroll, { passive: true });
     handleScroll();
-    return () => window.removeEventListener('scroll', handleScroll);
+    return () => {
+      window.removeEventListener('scroll', handleScroll);
+      if (frameId !== null) window.cancelAnimationFrame(frameId);
+    };
   }, [sectionIds]);
 
   return activeSection;

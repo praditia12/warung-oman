@@ -9,6 +9,7 @@ interface GalleryCardProps {
   bgClass: string;
   delay: number;
   imageSrc?: string;
+  thumbnailSrc?: string;
   imageAlt?: string;
   onClick?: () => void;
 }
@@ -20,6 +21,7 @@ function GalleryCard({
   bgClass,
   delay,
   imageSrc,
+  thumbnailSrc,
   imageAlt,
   onClick,
 }: GalleryCardProps): JSX.Element {
@@ -42,7 +44,7 @@ function GalleryCard({
       <div className="relative h-48 overflow-hidden">
         {hasImage ? (
           <img
-            src={imageSrc}
+            src={thumbnailSrc ?? imageSrc}
             alt={imageAlt ?? title}
             loading="lazy"
             decoding="async"
@@ -75,6 +77,7 @@ const GALLERY_ITEMS: GalleryCardProps[] = [
     bgClass: 'bg-gradient-to-br from-green-100 to-emerald-200',
     delay: 0,
     imageSrc: '/images/gallery-front.webp',
+    thumbnailSrc: '/images/gallery-front-thumb.webp',
     imageAlt: 'Tampak depan Warung Oman',
   },
   {
@@ -84,6 +87,7 @@ const GALLERY_ITEMS: GalleryCardProps[] = [
     bgClass: 'bg-gradient-to-br from-yellow-100 to-orange-200',
     delay: 100,
     imageSrc: '/images/gallery-shelf.webp',
+    thumbnailSrc: '/images/gallery-shelf-thumb.webp',
     imageAlt: 'Rak sembako lengkap di Warung Oman',
   },
   {
@@ -93,6 +97,7 @@ const GALLERY_ITEMS: GalleryCardProps[] = [
     bgClass: 'bg-gradient-to-br from-blue-100 to-indigo-200',
     delay: 200,
     imageSrc: '/images/gallery-digital.webp',
+    thumbnailSrc: '/images/gallery-digital-thumb.webp',
     imageAlt: 'Layanan digital Warung Oman',
   },
   {
@@ -102,6 +107,7 @@ const GALLERY_ITEMS: GalleryCardProps[] = [
     bgClass: 'bg-gradient-to-br from-purple-100 to-pink-200',
     delay: 300,
     imageSrc: '/images/gallery-qris.webp',
+    thumbnailSrc: '/images/gallery-qris-thumb.webp',
     imageAlt: 'Pembayaran QRIS di Warung Oman',
   },
   {

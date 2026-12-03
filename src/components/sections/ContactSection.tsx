@@ -1,9 +1,36 @@
+import { useEffect, useRef, useState } from 'react';
 import { CONTACT_INFO } from '@/data';
 import { SectionWrapper } from '@/components/ui/SectionWrapper';
 import { SectionHeading } from '@/components/ui/SectionHeading';
 import { openWhatsApp } from '@/utils';
 
 export function ContactSection(): JSX.Element {
+  const mapContainerRef = useRef<HTMLDivElement>(null);
+  const [isMapVisible, setIsMapVisible] = useState(false);
+
+  useEffect(() => {
+    const mapContainer = mapContainerRef.current;
+    if (!mapContainer) return;
+
+    if (!('IntersectionObserver' in window)) {
+      setIsMapVisible(true);
+      return;
+    }
+
+    const observer = new IntersectionObserver(
+      ([entry]) => {
+        if (entry?.isIntersecting) {
+          setIsMapVisible(true);
+          observer.disconnect();
+        }
+      },
+      { rootMargin: '0px' },
+    );
+
+    observer.observe(mapContainer);
+    return () => observer.disconnect();
+  }, []);
+
   const handleWhatsApp = (): void => {
     openWhatsApp(
       CONTACT_INFO.whatsapp,
@@ -109,18 +136,20 @@ export function ContactSection(): JSX.Element {
                 <p className="text-xs text-gray-500">Subang, Jawa Barat</p>
               </div>
             </div>
-            <div className="flex-1 relative bg-gray-100">
+            <div ref={mapContainerRef} className="flex-1 relative bg-gray-100">
               {/* Google Maps Embed - Replace src with actual embed URL */}
-              <iframe
-                src="https://www.google.com/maps/embed/v1/place?key=AIzaSyB2NIWI3Tv9iDPrlnowr_0ZqZWoAQydKJU&q=Warung%20Oman%2C%20Jalan%20Sadang%20Kp.%20Sadang%20Kaler%2C%20RT.10%2FRW.04%2C%20Parung%2C%20Subang%20Regency%2C%20West%20Java%2C%20Indonesia&maptype=roadmap"
-                width="100%"
-                height="100%"
-                style={{ border: 0, minHeight: '380px' }}
-                allowFullScreen
-                loading="lazy"
-                referrerPolicy="no-referrer-when-downgrade"
-                title="Lokasi Warung Oman di Google Maps"
-              />
+              {isMapVisible ? (
+                <iframe
+                  src="https://www.google.com/maps/embed/v1/place?key=AIzaSyB2NIWI3Tv9iDPrlnowr_0ZqZWoAQydKJU&q=Warung%20Oman%2C%20Jalan%20Sadang%20Kp.%20Sadang%20Kaler%2C%20RT.10%2FRW.04%2C%20Parung%2C%20Subang%20Regency%2C%20West%20Java%2C%20Indonesia&maptype=roadmap"
+                  width="100%"
+                  height="100%"
+                  style={{ border: 0, minHeight: '380px' }}
+                  allowFullScreen
+                  loading="lazy"
+                  referrerPolicy="no-referrer-when-downgrade"
+                  title="Lokasi Warung Oman di Google Maps"
+                />
+              ) : null}
             </div>
           </div>
         </div>

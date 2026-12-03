@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useMemo, useState } from 'react';
 import { NAV_ITEMS } from '@/data';
 import { useScrolled, useScrollSpy } from '@/hooks/useScrollSpy';
 import { scrollToSection, cn } from '@/utils';
@@ -6,7 +6,7 @@ import { scrollToSection, cn } from '@/utils';
 export function Navbar(): JSX.Element {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
   const scrolled = useScrolled(20);
-  const sectionIds = NAV_ITEMS.map((item) => item.id);
+  const sectionIds = useMemo(() => NAV_ITEMS.map((item) => item.id), []);
   const activeSection = useScrollSpy(sectionIds);
 
   const handleNavClick = (href: string): void => {

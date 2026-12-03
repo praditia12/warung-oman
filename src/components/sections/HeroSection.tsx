@@ -15,7 +15,9 @@ export function HeroSection(): JSX.Element {
       className="relative min-h-screen flex items-center overflow-hidden bg-primary-900 md:pt-16"
     >
       <img
-        src="/images/gallery-front.webp"
+        src="/images/hero-mobile.webp"
+        srcSet="/images/hero-mobile.webp 768w, /images/hero-desktop.webp 1440w"
+        sizes="100vw"
         alt=""
         aria-hidden="true"
         loading="eager"
