@@ -74,7 +74,7 @@ const GALLERY_ITEMS: GalleryCardProps[] = [
     description: 'Warung Oman yang nyaman dan mudah ditemukan',
     bgClass: 'bg-gradient-to-br from-green-100 to-emerald-200',
     delay: 0,
-    imageSrc: '/images/gallery-front.jpg',
+    imageSrc: '/images/gallery-front.webp',
     imageAlt: 'Tampak depan Warung Oman',
   },
   {
@@ -83,7 +83,7 @@ const GALLERY_ITEMS: GalleryCardProps[] = [
     description: 'Berbagai kebutuhan pokok tersedia lengkap',
     bgClass: 'bg-gradient-to-br from-yellow-100 to-orange-200',
     delay: 100,
-    imageSrc: '/images/gallery-shelf.jpg',
+    imageSrc: '/images/gallery-shelf.webp',
     imageAlt: 'Rak sembako lengkap di Warung Oman',
   },
   {
@@ -92,7 +92,7 @@ const GALLERY_ITEMS: GalleryCardProps[] = [
     description: 'Proses top up dan pembayaran yang cepat',
     bgClass: 'bg-gradient-to-br from-blue-100 to-indigo-200',
     delay: 200,
-    imageSrc: '/images/gallery-digital.png',
+    imageSrc: '/images/gallery-digital.webp',
     imageAlt: 'Layanan digital Warung Oman',
   },
   {
@@ -101,8 +101,8 @@ const GALLERY_ITEMS: GalleryCardProps[] = [
     description: 'Pembayaran mudah dengan scan QR code',
     bgClass: 'bg-gradient-to-br from-purple-100 to-pink-200',
     delay: 300,
-    // imageSrc: '/images/gallery-qris.jpg',
-    // imageAlt: 'Pembayaran QRIS di Warung Oman',
+    imageSrc: '/images/gallery-qris.webp',
+    imageAlt: 'Pembayaran QRIS di Warung Oman',
   },
   {
     emoji: '🤝',
