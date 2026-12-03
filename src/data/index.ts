@@ -96,7 +96,7 @@ export const FEATURES: FeatureItem[] = [
 export const TESTIMONIALS: Testimonial[] = [
   {
     id: '1',
-    name: 'Ibu Sari',
+    name: 'Bi Sari',
     role: 'Pelanggan Setia',
     content:
       'Sudah langganan di Warung Oman sejak lama. Harga sembako bersaing dan pelayanannya ramah. Bayar listrik juga bisa di sini, sangat praktis!',
@@ -105,16 +105,16 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: '2',
-    name: 'Pak Budi',
+    name: 'Pak Dede',
     role: 'Warga Sekitar',
     content:
-      'Top up GoPay dan DANA di sini prosesnya cepat banget. Tidak perlu repot ke ATM atau minimarket jauh. Warung Oman selalu bisa diandalkan!',
+      'Top up DANA di sini prosesnya cepat banget. Tidak perlu repot ke ATM atau minimarket jauh. Warung Oman selalu bisa diandalkan!',
     rating: 5,
-    avatar: 'B',
+    avatar: 'D',
   },
   {
     id: '3',
-    name: 'Mbak Rina',
+    name: 'Teh Rina',
     role: 'Pelanggan Rutin',
     content:
       'Belanja sembako sekaligus bayar tagihan air dan internet, semua bisa di Warung Oman. Hemat waktu dan tenaga. Recommended banget!',
@@ -123,12 +123,12 @@ export const TESTIMONIALS: Testimonial[] = [
   },
   {
     id: '4',
-    name: 'Pak Doni',
-    role: 'Pedagang Sayur',
+    name: 'Mang Asep',
+    role: 'Pedagang Siomay',
     content:
       'Setiap pagi belanja kebutuhan di sini. Stok selalu lengkap dan harganya pas di kantong. Pak Oman orangnya juga ramah dan jujur.',
     rating: 5,
-    avatar: 'D',
+    avatar: 'A',
   },
 ];
 
@@ -139,7 +139,6 @@ export const CONTACT_INFO: ContactInfo = {
   whatsappDisplay: '+62 881-0222-29288',
   operationalHours: [
     { day: 'Senin – Sabtu', hours: '07.00 – 20.00 WIB', isOpen: true },
-    // { day: 'Sabtu', hours: '07.00 – 20.00 WIB', isOpen: true },
     { day: 'Minggu', hours: '07.00 – 19.00 WIB', isOpen: true },
     { day: 'Hari Libur Nasional', hours: '07.00 – 18.00 WIB', isOpen: true },
   ],

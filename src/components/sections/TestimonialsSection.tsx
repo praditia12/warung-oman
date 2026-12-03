@@ -71,7 +71,7 @@ export function TestimonialsSection(): JSX.Element {
                 </span>
               ))}
             </div>
-            <p className="text-4xl font-bold font-display text-primary-700">5.0</p>
+            <p className="text-4xl font-bold font-display text-primary-700">4.9</p>
             <p className="text-sm text-gray-600">Rating rata-rata dari pelanggan kami</p>
           </div>
         </div>
